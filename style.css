@@ -192,3 +192,8 @@ mark { background: var(--nerve); color: var(--on-nerve); padding: 0.05em 0.3em; 
   .lines li { display: block; }
   .lines .when { display: block; font-size: 0.9375rem; }
 }
+
+/* Subsections inside a project or demo */
+.entries .sub { margin-top: 1.25rem; padding-left: 1rem; border-left: 3px solid var(--rule); }
+.entries .sub-title { margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.35; }
+.entries .sub .desc { margin-top: 0.3rem; }
