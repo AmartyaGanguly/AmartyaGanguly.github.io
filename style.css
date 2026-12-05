@@ -197,3 +197,10 @@ mark { background: var(--nerve); color: var(--on-nerve); padding: 0.05em 0.3em; 
 .entries .sub { margin-top: 1.25rem; padding-left: 1rem; border-left: 3px solid var(--rule); }
 .entries .sub-title { margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.35; }
 .entries .sub .desc { margin-top: 0.3rem; }
+
+
+/* GIFs or pictures side by side, with a short caption under each */
+.media-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 0.9rem; }
+.media-grid figure { margin: 0; }
+.media-grid img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--rule); }
+.media-grid figcaption { margin-top: 0.35rem; font-size: 0.875rem; color: var(--ink-soft); }
